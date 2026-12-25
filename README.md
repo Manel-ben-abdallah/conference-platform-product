@@ -14,7 +14,7 @@ I own the product vision of a web platform that brings the whole life cycle of a
 Organisers juggle several tools and manual e-mails to run a conference, with integrity checks and payments on top.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=f3a371f3)
 
 `Project scope` → `BPMN processes` → `Roadmap & backlog` → `Prototypes` → `QA test base` → `Client demo`
 
@@ -54,7 +54,7 @@ Je porte la vision produit d'une plateforme web qui réunit tout le cycle de vie
 Les organisateurs jonglent entre plusieurs outils et des e-mails manuels pour gérer une conférence, avec en plus les contrôles d'intégrité et le paiement.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=f3a371f3)
 
 `Project scope` → `BPMN processes` → `Roadmap & backlog` → `Prototypes` → `QA test base` → `Client demo`
 
