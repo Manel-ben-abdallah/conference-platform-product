@@ -4,7 +4,7 @@
 
 🇬🇧 English · [🇫🇷 Version française](#-version-française)
 
-**Context** — Chamk Consulting, 2026 — Product Owner & software QA
+**Context** — Company project, 2026 — Product Owner & software QA
 
 I own the product vision of a web platform that brings the whole life cycle of a scientific conference into one tool — submission, review, decision, final version — for organisers, authors and reviewers.
 
@@ -44,7 +44,7 @@ Organisers juggle several tools and manual e-mails to run a conference, with int
 
 ### Plateforme de gestion de conférences scientifiques (Product Owner)
 
-**Contexte** — Chamk Consulting, 2026 — Product Owner & QA logiciel
+**Contexte** — Projet d'entreprise, 2026 — Product Owner & QA logiciel
 
 Je porte la vision produit d'une plateforme web qui réunit tout le cycle de vie d'une conférence scientifique dans un seul outil — soumission, évaluation, décision, version finale — pour les organisateurs, les auteurs et les reviewers.
 
